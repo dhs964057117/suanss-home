@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SuanSuan Tools — Browser Image Utilities, Developer Toolbox &amp; SnapSaver</title>
-  <meta name="description" content="Official home of SuanSuan Tools (suanss.com): CutImage local image tools, DevTools developer utilities for JSON/Base64/Timestamps, and SnapSaver Browser for Android.">
+  <title>SuanSuan Tools — Web Utilities, Android Apps &amp; Open Source</title>
+  <meta name="description" content="Official home of SuanSuan Tools (suanss.com): CutImage, DevTools (JSON), AppPreviewed, SnapSaver Browser, Xshare local transfer, Titan-Downloader, and Antigravity-mobile.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://suanss.com/">
   <meta name="google-adsense-account" content="ca-pub-1351402912518551">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SuanSuan Tools">
-  <meta property="og:title" content="SuanSuan Tools — Practical Web Utilities &amp; Android Apps">
-  <meta property="og:description" content="Explore CutImage for local image processing, DevTools for JSON and developer debugging, and SnapSaver Browser for Android.">
+  <meta property="og:title" content="SuanSuan Tools — Web Utilities, Android Apps &amp; Open Source">
+  <meta property="og:description" content="Focused browser utilities, local-first Android apps, and open-source engineering tools under suanss.com.">
   <meta property="og:url" content="https://suanss.com/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="SuanSuan Tools — Practical Web Utilities &amp; Android Apps">
-  <meta name="twitter:description" content="Explore CutImage for local image processing, DevTools for JSON and developer debugging, and SnapSaver Browser for Android.">
+  <meta name="twitter:title" content="SuanSuan Tools — Web Utilities, Android Apps &amp; Open Source">
+  <meta name="twitter:description" content="Explore CutImage, DevTools, AppPreviewed, SnapSaver, Xshare, Titan-Downloader, and Antigravity-mobile.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">{
@@ -40,11 +40,15 @@
     },
     {
       "@type": "ItemList",
-      "name": "SuanSuan Tools Products",
+      "name": "SuanSuan Tools Directory",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "CutImage Online Image Tools", "url": "https://imagetools.suanss.com/" },
         { "@type": "ListItem", "position": 2, "name": "DevTools 极客工具箱", "url": "https://json.suanss.com/" },
-        { "@type": "ListItem", "position": 3, "name": "SnapSaver Browser for Android", "url": "https://snapsaver.suanss.com/" }
+        { "@type": "ListItem", "position": 3, "name": "AppPreviewed Store Mockups", "url": "https://preview.suanss.com/" },
+        { "@type": "ListItem", "position": 4, "name": "SnapSaver Browser for Android", "url": "https://snapsaver.suanss.com/" },
+        { "@type": "ListItem", "position": 5, "name": "Xshare: Local File Transfer", "url": "https://xshare.suanss.com/" },
+        { "@type": "ListItem", "position": 6, "name": "Titan-Downloader (GitHub)", "url": "https://github.com/dhs964057117/Titan-Downloader" },
+        { "@type": "ListItem", "position": 7, "name": "Antigravity-mobile (GitHub)", "url": "https://github.com/dhs964057117/Antigravity-mobile" }
       ]
     }
   ]
@@ -52,129 +56,425 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/">
         <span class="brand-mark" aria-hidden="true">S</span>
-        <span>SuanSuan Tools</span>
+        <span>SuanSuan</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="https://imagetools.suanss.com/">CutImage</a>
-        <a href="https://json.suanss.com/">DevTools (JSON)</a>
-        <a href="https://snapsaver.suanss.com/">SnapSaver</a>
+        <a href="#web-tools">Web Tools</a>
+        <a href="#mobile-apps">Android &amp; Sharing</a>
+        <a href="#open-source">Open Source</a>
         <a href="/about">About</a>
         <a href="/privacy">Privacy</a>
       </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light or dark theme">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
     </div>
   </header>
 
   <main id="main-content">
     <section class="hero">
-      <p class="eyebrow">Independent Web &amp; Mobile Utilities</p>
-      <h1>Practical browser tools and Android utilities, built without account walls</h1>
-      <p class="lead">SuanSuan Tools maintains focused web utilities that run directly in your browser—so your image files and code snippets stay on your device—alongside SnapSaver Browser for Android. Pick a tool below or read how each project handles data and limitations.</p>
+      <p class="eyebrow">Independent Studio · suanss.com</p>
+      <h1>Tools designed to stay fast, local, and uncluttered.</h1>
+      <p class="hero-sub">SuanSuan Tools brings together focused browser utilities, local-network Android apps, and open-source engineering libraries—without sign-up walls or hidden uploads.</p>
+      <div class="hero-actions">
+        <a class="pill-btn pill-btn-primary" href="#web-tools">Explore Products</a>
+        <a class="pill-btn pill-btn-secondary" href="https://github.com/dhs964057117" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+      </div>
     </section>
 
-    <section class="section" aria-labelledby="products-heading">
-      <h2 id="products-heading">Products on suanss.com</h2>
-      <p class="section-desc">Each product lives on its own dedicated subdomain with focused documentation, practical examples, and clear boundaries.</p>
+    <div class="filter-bar" role="region" aria-label="Filter catalog by category">
+      <div class="segmented" role="group" aria-label="Category filter">
+        <button type="button" class="seg-btn" data-filter="all" aria-pressed="true">All (7)</button>
+        <button type="button" class="seg-btn" data-filter="web" aria-pressed="false">Web Utilities (3)</button>
+        <button type="button" class="seg-btn" data-filter="mobile" aria-pressed="false">Android &amp; Sharing (2)</button>
+        <button type="button" class="seg-btn" data-filter="oss" aria-pressed="false">Open Source (2)</button>
+      </div>
+    </div>
+
+    <!-- Category 1: Web Utilities -->
+    <section class="section" id="web-tools" data-section="web" aria-labelledby="web-heading">
+      <div class="section-header">
+        <h2 id="web-heading">Web Utilities</h2>
+        <p>Run directly in your browser. Zero account requirements.</p>
+      </div>
 
       <div class="grid">
-        <article class="card">
-          <span class="card-tag">Web App · English · Local Processing</span>
-          <h3>CutImage — Online Image Tools</h3>
-          <p>Compress JPEG/WebP/PNG files, resize by exact pixels or percentage, crop to web ratios, convert formats, generate multi-size PNG favicons, and trace simple SVGs locally via browser Canvas APIs.</p>
-          <a class="btn" href="https://imagetools.suanss.com/">Open CutImage →</a>
-          <div class="card-links">
-            <a href="https://imagetools.suanss.com/compress">Compress</a>
-            <a href="https://imagetools.suanss.com/resize">Resize</a>
-            <a href="https://imagetools.suanss.com/convert">Convert</a>
-            <a href="https://imagetools.suanss.com/guides">Image Guides</a>
+        <article class="card" data-category="web">
+          <div class="card-top">
+            <span class="app-icon icon-indigo" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            </span>
+            <span class="card-badge">Web · English</span>
+          </div>
+          <div>
+            <h3>CutImage</h3>
+            <p class="card-domain">imagetools.suanss.com</p>
+          </div>
+          <p>Compress JPEG, WebP, and PNG images locally with target-KB search, resize by pixels or percentage, crop, convert formats, generate PNG favicons, and trace simple SVGs.</p>
+          <div class="card-meta">
+            <span class="chip">Canvas API</span>
+            <span class="chip">No Uploads</span>
+            <span class="chip">6 Tools + Guides</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://imagetools.suanss.com/">
+              <span>Open CutImage</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://imagetools.suanss.com/compress">Compress</a>
+              <a href="https://imagetools.suanss.com/resize">Resize</a>
+              <a href="https://imagetools.suanss.com/guides">Guides</a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
-          <span class="card-tag">Web App · 简体中文 · 本地运算</span>
-          <h3>DevTools 极客工具箱</h3>
-          <p>面向研发与联调的 12 款纯本地浏览器工具：严格 JSON 格式化校验与类型草稿生成、Base64 编解码、Unix 时间戳与时区换算、JWT 解码、正则表达式测试、MD5/SHA 哈希、文本 Diff 与 Cron 校验。</p>
-          <a class="btn" href="https://json.suanss.com/">打开 DevTools →</a>
-          <div class="card-links">
-            <a href="https://json.suanss.com/tools/json-formatter/">JSON 格式化</a>
-            <a href="https://json.suanss.com/tools/timestamp/">时间戳转换</a>
-            <a href="https://json.suanss.com/tools/jwt/">JWT 解码</a>
-            <a href="https://json.suanss.com/guides/">排错指南</a>
+        <article class="card" data-category="web">
+          <div class="card-top">
+            <span class="app-icon icon-blue" aria-hidden="true">{ }</span>
+            <span class="card-badge">Web · 简体中文</span>
+          </div>
+          <div>
+            <h3>DevTools 极客工具箱</h3>
+            <p class="card-domain">json.suanss.com</p>
+          </div>
+          <p>12 browser-local developer utilities: strict JSON formatter/validator with collapsible tree view and TS/Go export, Base64, Unix timestamps, JWT decoder, Regex, Hash, Diff, and Cron.</p>
+          <div class="card-meta">
+            <span class="chip">12 Dev Tools</span>
+            <span class="chip">Web Crypto</span>
+            <span class="chip">5 Debug Guides</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://json.suanss.com/">
+              <span>打开 DevTools</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://json.suanss.com/tools/json-formatter/">JSON 格式化</a>
+              <a href="https://json.suanss.com/tools/timestamp/">时间戳</a>
+              <a href="https://json.suanss.com/guides/">排错指南</a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
-          <span class="card-tag">Android App · Official Product Site</span>
-          <h3>SnapSaver Browser for Android</h3>
-          <p>Official product documentation, setup steps, and troubleshooting guides for SnapSaver Browser on Android 7.0+, covering MP4 and HLS/M3U8 media detection, download management, and offline playback.</p>
-          <a class="btn" href="https://snapsaver.suanss.com/">Visit SnapSaver →</a>
-          <div class="card-links">
-            <a href="https://snapsaver.suanss.com/zh-CN/">简体中文版</a>
-            <a href="https://snapsaver.suanss.com/guides/download-videos/">Download Guide</a>
-            <a href="https://snapsaver.suanss.com/support/">App Support</a>
+        <article class="card" data-category="web">
+          <div class="card-top">
+            <span class="app-icon icon-teal" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>
+            </span>
+            <span class="card-badge">Web · Mockup Studio</span>
+          </div>
+          <div>
+            <h3>AppPreviewed</h3>
+            <p class="card-domain">preview.suanss.com</p>
+          </div>
+          <p>Design and export App Store and Google Play listing screenshots and device mockups directly in your browser—built for indie developers preparing store launches.</p>
+          <div class="card-meta">
+            <span class="chip">App Store</span>
+            <span class="chip">Google Play</span>
+            <span class="chip">Mockup Generator</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://preview.suanss.com/">
+              <span>Open AppPreviewed</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://preview.suanss.com/">Launch Studio</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="compare-heading">
-      <h2 id="compare-heading">Quick guide: which tool should I open?</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Task</th>
-              <th>Recommended site</th>
-              <th>Where processing runs</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Shrink photos for upload limits (KB/MB), convert PNG/JPEG/WebP, create favicons</td>
-              <td><a href="https://imagetools.suanss.com/compress">CutImage (imagetools.suanss.com)</a></td>
-              <td>Locally in your browser via Canvas</td>
-            </tr>
-            <tr>
-              <td>Validate API JSON, convert Unix timestamps, inspect JWT payloads, test Regex</td>
-              <td><a href="https://json.suanss.com/tools/json-formatter/">DevTools (json.suanss.com)</a></td>
-              <td>Locally in your browser via JavaScript &amp; Web Crypto</td>
-            </tr>
-            <tr>
-              <td>Install or troubleshoot SnapSaver Browser on an Android phone</td>
-              <td><a href="https://snapsaver.suanss.com/">SnapSaver (snapsaver.suanss.com)</a></td>
-              <td>Android device (Google Play app)</td>
-            </tr>
-          </tbody>
-        </table>
+    <!-- Category 2: Android & Local Sharing -->
+    <section class="section" id="mobile-apps" data-section="mobile" aria-labelledby="mobile-heading">
+      <div class="section-header">
+        <h2 id="mobile-heading">Android &amp; Local Sharing</h2>
+        <p>Official product documentation and local-first device utilities.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card" data-category="mobile">
+          <div class="card-top">
+            <span class="app-icon icon-pink" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </span>
+            <span class="card-badge">Android 7.0+ · Google Play</span>
+          </div>
+          <div>
+            <h3>SnapSaver Browser</h3>
+            <p class="card-domain">snapsaver.suanss.com</p>
+          </div>
+          <p>Official product site for the SnapSaver Android browser—covering MP4 and HLS/M3U8 media detection, download management, built-in file organization, and step-by-step troubleshooting guides.</p>
+          <div class="card-meta">
+            <span class="chip">Media Sniffer</span>
+            <span class="chip">M3U8 &amp; MP4</span>
+            <span class="chip">Offline Player</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://snapsaver.suanss.com/">
+              <span>Visit SnapSaver Site</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://snapsaver.suanss.com/zh-CN/">简体中文</a>
+              <a href="https://snapsaver.suanss.com/guides/download-videos/">Download Guide</a>
+              <a href="https://snapsaver.suanss.com/support/">Support</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <div class="card-top">
+            <span class="app-icon icon-green" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+            </span>
+            <span class="card-badge">Android 8.0+ · LAN Transfer</span>
+          </div>
+          <div>
+            <h3>Xshare: File Transfer</h3>
+            <p class="card-domain">xshare.suanss.com</p>
+          </div>
+          <p>Share original photos, videos, and files directly between Android devices and desktop browsers over your local Wi-Fi or hotspot. QR pairing, SHA-256 verification, no ads, and no cloud relay.</p>
+          <div class="card-meta">
+            <span class="chip">Direct LAN</span>
+            <span class="chip">SHA-256 Verified</span>
+            <span class="chip">Zero Cloud Relay</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://xshare.suanss.com/">
+              <span>Explore Xshare</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://xshare.suanss.com/privacy">Privacy</a>
+              <a href="https://xshare.suanss.com/support">Support</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section prose" aria-labelledby="principles-heading">
-      <h2 id="principles-heading">How we build and maintain these tools</h2>
-      <p>Every utility published under <strong>suanss.com</strong> follows three practical standards:</p>
-      <ul>
-        <li><strong>Honest capability boundaries:</strong> We state what a tool does and where browser or platform limits apply (such as EXIF stripping in Canvas exports, JavaScript safe-integer limits in JSON, or DRM restrictions on media sites).</li>
-        <li><strong>Local-first processing for web tools:</strong> Selected images in CutImage and text inputs in DevTools are processed inside your browser tab without uploading files to an application backend.</li>
-        <li><strong>Direct feedback channels:</strong> Bugs and guide corrections can be reported via our public GitHub repositories or email listed on the <a href="/about">About page</a>.</li>
-      </ul>
+    <!-- Category 3: Open Source on GitHub -->
+    <section class="section" id="open-source" data-section="oss" aria-labelledby="oss-heading">
+      <div class="section-header">
+        <h2 id="oss-heading">Open Source Projects</h2>
+        <p>Libraries and tools maintained on GitHub under open-source licenses.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card" data-category="oss">
+          <div class="card-top">
+            <span class="app-icon icon-amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </span>
+            <span class="card-badge">Kotlin · Apache-2.0 · 62★</span>
+          </div>
+          <div>
+            <h3>Titan-Downloader</h3>
+            <p class="card-domain">github.com/dhs964057117/Titan-Downloader</p>
+          </div>
+          <p>A high-concurrency, non-invasive Android download engine inspired by OkHttp's Dispatcher. Supports HTTP/HTTPS and HLS/M3U8 streams, WorkManager background execution, breakpoint resume, and File/Content/Document URIs.</p>
+          <div class="card-meta">
+            <span class="chip">Kotlin</span>
+            <span class="chip">HLS / M3U8</span>
+            <span class="chip">WorkManager</span>
+            <span class="chip">JitPack</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://github.com/dhs964057117/Titan-Downloader" target="_blank" rel="noopener noreferrer">
+              <span>View on GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://github.com/dhs964057117/Titan-Downloader/blob/main/README-zh.md" target="_blank" rel="noopener noreferrer">中文文档</a>
+              <a href="https://github.com/dhs964057117/Titan-Downloader/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="oss">
+          <div class="card-top">
+            <span class="app-icon icon-slate" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </span>
+            <span class="card-badge">JavaScript · GPL-3.0</span>
+          </div>
+          <div>
+            <h3>Antigravity-mobile</h3>
+            <p class="card-domain">github.com/dhs964057117/Antigravity-mobile</p>
+          </div>
+          <p>Monitor and control your Antigravity AI coding sessions from your phone. Features MorphDOM in-place rendering for flicker-free updates, smart scroll locking, CSS caching, and one-click Cloudflare Zero-Trust Tunnel with Magic QR login.</p>
+          <div class="card-meta">
+            <span class="chip">MorphDOM</span>
+            <span class="chip">Cloudflare Tunnel</span>
+            <span class="chip">Magic QR</span>
+          </div>
+          <div class="card-actions">
+            <a class="card-cta" href="https://github.com/dhs964057117/Antigravity-mobile" target="_blank" rel="noopener noreferrer">
+              <span>View on GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <div class="card-sublinks">
+              <a href="https://github.com/dhs964057117/Antigravity-mobile/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Directory Overview Table -->
+    <section class="section" aria-labelledby="directory-heading">
+      <div class="section-header">
+        <h2 id="directory-heading">At a Glance</h2>
+        <p>Where each project runs and how to reach it.</p>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Project</th>
+                <th>Category</th>
+                <th>Runtime &amp; Privacy Model</th>
+                <th>Destination</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CutImage</strong></td>
+                <td>Web Utility</td>
+                <td>Browser-local Canvas API; files stay on your device</td>
+                <td><a href="https://imagetools.suanss.com/">imagetools.suanss.com</a></td>
+              </tr>
+              <tr>
+                <td><strong>DevTools 极客工具箱</strong></td>
+                <td>Web Utility</td>
+                <td>Browser-local JS &amp; Web Crypto; no server payload</td>
+                <td><a href="https://json.suanss.com/">json.suanss.com</a></td>
+              </tr>
+              <tr>
+                <td><strong>AppPreviewed</strong></td>
+                <td>Web Utility</td>
+                <td>Browser-based App Store &amp; Play mockup designer</td>
+                <td><a href="https://preview.suanss.com/">preview.suanss.com</a></td>
+              </tr>
+              <tr>
+                <td><strong>SnapSaver Browser</strong></td>
+                <td>Android App</td>
+                <td>On-device Android browser, media sniffer &amp; player</td>
+                <td><a href="https://snapsaver.suanss.com/">snapsaver.suanss.com</a></td>
+              </tr>
+              <tr>
+                <td><strong>Xshare: File Transfer</strong></td>
+                <td>Android &amp; LAN</td>
+                <td>Direct Wi-Fi / hotspot transfer; no cloud relay</td>
+                <td><a href="https://xshare.suanss.com/">xshare.suanss.com</a></td>
+              </tr>
+              <tr>
+                <td><strong>Titan-Downloader</strong></td>
+                <td>Open Source</td>
+                <td>Kotlin/Android download engine (Apache-2.0)</td>
+                <td><a href="https://github.com/dhs964057117/Titan-Downloader" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+              </tr>
+              <tr>
+                <td><strong>Antigravity-mobile</strong></td>
+                <td>Open Source</td>
+                <td>Mobile AI session bridge over Cloudflare Tunnel (GPL-3.0)</td>
+                <td><a href="https://github.com/dhs964057117/Antigravity-mobile" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Standards -->
+    <section class="section" aria-labelledby="standards-heading">
+      <div class="prose-card">
+        <h2 id="standards-heading">Built with clear boundaries</h2>
+        <p>Every tool and repository published under SuanSuan Tools adheres to three core engineering commitments.</p>
+        <div class="principles-grid">
+          <div class="principle-item">
+            <h3>Local-First by Default</h3>
+            <p>CutImage and DevTools process images and text in your browser tab; Xshare transfers files over your local network without cloud relays.</p>
+          </div>
+          <div class="principle-item">
+            <h3>Transparent Limits</h3>
+            <p>Each product documents real constraints—such as Canvas EXIF stripping, 53-bit JS integer precision, or DRM playback blocks.</p>
+          </div>
+          <div class="principle-item">
+            <h3>Open Source &amp; Verifiable</h3>
+            <p>Repositories, build pipelines, and issue trackers are public on GitHub so bugs and corrections can be inspected directly.</p>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>© 2026 SuanSuan Tools (suanss.com). Independent web &amp; Android utilities.</span>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="https://imagetools.suanss.com/">CutImage</a>
-        <a href="https://json.suanss.com/">DevTools</a>
-        <a href="https://snapsaver.suanss.com/">SnapSaver</a>
-        <a href="/about">About</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/sitemap.xml">Sitemap</a>
-      </nav>
+      <div class="footer-row">
+        <span>© 2026 SuanSuan Tools (suanss.com). Independent web, Android &amp; open-source utilities.</span>
+        <nav class="footer-links" aria-label="Footer site links">
+          <a href="/about">About</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="https://github.com/dhs964057117" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-row">
+        <nav class="footer-links" aria-label="Products directory">
+          <a href="https://imagetools.suanss.com/">CutImage</a>
+          <a href="https://json.suanss.com/">DevTools</a>
+          <a href="https://preview.suanss.com/">AppPreviewed</a>
+          <a href="https://snapsaver.suanss.com/">SnapSaver</a>
+          <a href="https://xshare.suanss.com/">Xshare</a>
+          <a href="https://github.com/dhs964057117/Titan-Downloader" target="_blank" rel="noopener noreferrer">Titan-Downloader</a>
+          <a href="https://github.com/dhs964057117/Antigravity-mobile" target="_blank" rel="noopener noreferrer">Antigravity-mobile</a>
+        </nav>
+      </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      try {
+        var saved = localStorage.getItem('suanss-theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (e) {}
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var current = root.getAttribute('data-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var next = current === 'dark' ? 'light' : current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark');
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('suanss-theme', next); } catch (e) {}
+        });
+      }
+
+      var buttons = document.querySelectorAll('.seg-btn[data-filter]');
+      var sections = document.querySelectorAll('[data-section]');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+          sections.forEach(function (sec) {
+            var match = filter === 'all' || sec.getAttribute('data-section') === filter;
+            sec.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
