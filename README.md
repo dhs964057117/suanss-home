@@ -1,19 +1,30 @@
-# SuanSuan Tools Root Portal (`https://suanss.com/`)
+# SuanSuan Tools
 
-轻量静态根域品牌导航主页，用于解决 `suanss.com` 与 `snapsaver.suanss.com` 双域名重复问题，并为三个子站提供清晰的品牌枢纽与自然内链入口。
+Official website: **https://suanss.com/**
 
-## 部署到 Cloudflare Pages
+Independent web utilities and Android software hub under `suanss.com`. This repository serves the root domain portal (`https://suanss.com/`), providing a lightweight brand directory, privacy disclosure, and direct links to each dedicated product subdomain.
 
-1. 新建 Cloudflare Pages 项目（如 `suanss-home`），Framework preset 选 `None`，构建命令留空，输出目录设为 `.`（或使用 `npx wrangler pages deploy . --project-name=suanss-home` 发布）。
-2. 在原 `snapsaverbrowser` 项目的 **Custom domains** 中移除 `suanss.com` 与 `www.suanss.com`（仅保留 `snapsaver.suanss.com`）。
-3. 在新项目 `suanss-home` 的 **Custom domains** 中绑定 `suanss.com`。
-4. 在 Cloudflare 域名 **Rules → Redirect Rules** 中添加 `www` 永久重定向规则：
-   - 匹配条件：`Hostname equals www.suanss.com`
-   - 目标 URL（动态）：`concat("https://suanss.com", http.request.uri.path)`
-   - 状态码：`301`（保留查询字符串）
-5. 上线后检查：
-   - `https://suanss.com/`、`https://suanss.com/about`、`https://suanss.com/privacy` 返回 `200`
-   - `https://suanss.com/ads.txt` 返回 `200` 且包含 `pub-1351402912518551`
-   - `https://suanss.com/nonexistent-check` 返回 `404` + `X-Robots-Tag: noindex`
-   - `https://www.suanss.com/` 301 跳转至 `https://suanss.com/`
-6. 在 Google Search Console 提交 `https://suanss.com/sitemap.xml`。
+## Live Products
+
+- **Root Portal**: https://suanss.com/
+- **CutImage — Online Image Tools**: https://imagetools.suanss.com/ (local browser image compression, resize, crop, convert, PNG favicons, and SVG tracing)
+- **DevTools 极客工具箱**: https://json.suanss.com/ (12 browser-local developer utilities including JSON formatter/validator, Base64, Unix timestamps, JWT decoder, Regex, Hash, Diff, and Cron)
+- **SnapSaver Browser for Android**: https://snapsaver.suanss.com/ (official product documentation and troubleshooting for Android 7.0+)
+
+## Local Build & Verification
+
+Requires Node.js 18+ (zero external npm dependencies):
+
+```sh
+npm run build
+```
+
+`npm run build` copies only the 11 public files (`index.html`, `about.html`, `privacy.html`, `404.html`, `styles.css`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `ads.txt`, `_headers`, `_redirects`) into `dist/`.
+
+## Cloudflare Pages Deployment (Git Integration)
+
+- **Framework preset**: `None`
+- **Production branch**: `main`
+- **Build command**: `npm run build`
+- **Build output directory**: `dist`
+- **Custom domain**: `suanss.com` (`www.suanss.com` 301 redirects to `https://suanss.com/` via Cloudflare Redirect Rules)
