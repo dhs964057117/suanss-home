@@ -2,14 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://suanss.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/google-play-14-day-closed-testing</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/local-wifi-direct-file-transfer-security</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/android-hls-m3u8-mp4-playback-guide</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/app-store-screenshot-sizes-checklist</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/client-side-image-compression-webp-jpeg</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://suanss.com/guides/json-64-bit-integer-precision-guide</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://suanss.com/about</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://suanss.com/privacy</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

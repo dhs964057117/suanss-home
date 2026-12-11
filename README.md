@@ -14,6 +14,7 @@ Independent web utilities, local-first Android applications, and open-source eng
 ### Android & Local Sharing
 - **SnapSaver Browser**: https://snapsaver.suanss.com/ — Official product site and troubleshooting documentation for the Android app ([GitHub](https://github.com/dhs964057117/snapsaver)).
 - **Xshare: File Transfer**: https://xshare.suanss.com/ — Direct local-network file sharing between Android devices and browsers with QR pairing and SHA-256 verification.
+- **TestFlight**: https://testflight.suanss.com/ — Peer-to-peer Android closed testing platform for Google Play's 14-day physical-device testing requirement.
 
 ### Open Source Projects
 - **Titan-Downloader**: https://github.com/dhs964057117/Titan-Downloader — High-concurrency Kotlin/Android download engine supporting HTTP/HTTPS, HLS/M3U8, WorkManager, and breakpoint resumption (Apache-2.0).
