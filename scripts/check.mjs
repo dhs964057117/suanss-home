@@ -33,6 +33,7 @@ for (const url of [
   'https://snapsaver.suanss.com/',
   'https://xshare.suanss.com/',
   'https://testflight.suanss.com/',
+  'https://tidyflip.suanss.com/',
   'https://github.com/dhs964057117/Titan-Downloader',
   'https://github.com/dhs964057117/Antigravity-mobile',
   '/guides/',

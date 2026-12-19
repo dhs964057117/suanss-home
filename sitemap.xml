@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://suanss.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://suanss.com/guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://suanss.com/guides/google-play-14-day-closed-testing</loc>
@@ -33,11 +33,15 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://suanss.com/guides/android-scoped-storage-safe-photo-cleanup</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://suanss.com/about</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://suanss.com/privacy</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>

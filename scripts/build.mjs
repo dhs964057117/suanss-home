@@ -16,6 +16,7 @@ const publicFiles = [
   'favicon.svg',
   'robots.txt',
   'ads.txt',
+  'app-ads.txt',
   '_headers',
   '_redirects',
 ];
@@ -65,6 +66,7 @@ const footerHtml = () => `  <footer class="site-footer">
           <a href="https://snapsaver.suanss.com/">SnapSaver</a>
           <a href="https://xshare.suanss.com/">Xshare</a>
           <a href="https://testflight.suanss.com/">TestFlight</a>
+          <a href="https://tidyflip.suanss.com/">TidyFlip</a>
           <a href="https://github.com/dhs964057117/Titan-Downloader" target="_blank" rel="noopener noreferrer">Titan-Downloader</a>
           <a href="https://github.com/dhs964057117/Antigravity-mobile" target="_blank" rel="noopener noreferrer">Antigravity-mobile</a>
         </nav>
@@ -267,11 +269,11 @@ ${otherGuides}
 }
 
 const sitemapUrls = [
-  { loc: `${ORIGIN}/`, lastmod: '2026-12-11' },
-  { loc: `${ORIGIN}/guides/`, lastmod: '2026-12-11' },
+  { loc: `${ORIGIN}/`, lastmod: '2026-12-19' },
+  { loc: `${ORIGIN}/guides/`, lastmod: '2026-12-19' },
   ...GUIDES.map((g) => ({ loc: `${ORIGIN}/guides/${g.slug}`, lastmod: g.published })),
-  { loc: `${ORIGIN}/about`, lastmod: '2026-12-11' },
-  { loc: `${ORIGIN}/privacy`, lastmod: '2026-12-11' },
+  { loc: `${ORIGIN}/about`, lastmod: '2026-12-19' },
+  { loc: `${ORIGIN}/privacy`, lastmod: '2026-12-19' },
 ];
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>

@@ -295,4 +295,36 @@ JSON.parse('{"id": 1849203847561928374}').id
       <p><a href="https://json.suanss.com/tools/json-formatter/">DevTools JSON Formatter</a> formats and validates JSON locally using text-preserving scanning, alongside timestamp conversion, JWT header/payload inspection, SHA/HMAC Web Crypto hashing, and TypeScript/Go struct generation—all without transmitting API keys or production records off your machine.</p>
     `,
   },
+  {
+    slug: 'android-scoped-storage-safe-photo-cleanup',
+    category: 'Android Storage',
+    title: 'Android Scoped Storage & Photo Cleanup Safety: How MediaStore Trash Prevents Data Loss',
+    description:
+      'How Android 11–15 Scoped Storage, READ_MEDIA_VISUAL_USER_SELECTED, and MediaStore.createTrashRequest let on-device photo organizers build yearly FlipBooks and swipe cleanup without permanent accidental deletion.',
+    published: '2026-12-19',
+    readTime: '6 min read',
+    relatedName: 'TidyFlip：Memories & clean',
+    relatedUrl: 'https://tidyflip.suanss.com/',
+    relatedCta: 'Explore TidyFlip Official Site',
+    bodyHtml: `
+      <p>Cleaning up years of camera-roll clutter—duplicate burst shots, accidental pocket recordings, and old screenshots—should feel tactile and reversible rather than risky. Modern Android versions enforce strict Scoped Storage boundaries specifically so apps cannot silently delete or exfiltrate personal photos in the background.</p>
+
+      <h2>Safe Deletion Under Android 11–15 MediaStore</h2>
+      <ul>
+        <li><strong>Selected photo access (Android 14+):</strong> Declaring <code>READ_MEDIA_VISUAL_USER_SELECTED</code> alongside media permissions lets users grant either full library access for yearly FlipBooks or partial photo access cleanly.</li>
+        <li><strong>Two-step recoverable deletion:</strong> Calling <code>MediaStore.createTrashRequest()</code> instead of an immediate hard delete invokes Android's native system confirmation sheet and moves discarded clutter into the system trash bin, remaining recoverable for 30 days.</li>
+        <li><strong>Zero-upload EXIF timeline clustering:</strong> Grouping thousands of photos into yearly memory FlipBooks, 12-month calendars, and MP4 recap clips relies strictly on local <code>MediaStore</code> queries and hardware codecs—no cloud indexing required.</li>
+      </ul>
+
+      <h2>Checklist for Private On-Device Photo Organizers</h2>
+      <ol>
+        <li>Keep visual clustering, duplicate scoring, and video encoding 100% offline with zero server uploads.</li>
+        <li>Disable ad-id profiling inside diagnostic SDKs (<code>AD_STORAGE=denied</code>, <code>AD_PERSONALIZATION=denied</code>) so analytics never mixes with personal photo usage.</li>
+        <li>Publish clear, transparent local data deletion guidance (for example via <code>/delete-account</code>) alongside Android system storage controls.</li>
+      </ol>
+
+      <h2>Tactile FlipBooks Without Cloud Lock-In</h2>
+      <p><a href="https://tidyflip.suanss.com/">TidyFlip：Memories &amp; clean</a> applies this exact architecture—turning camera rolls into 3D yearly FlipBooks with date-aware calendar cleanup, shake-to-undo swipe gestures, and native Android system trash safety.</p>
+    `,
+  },
 ];
