@@ -145,7 +145,7 @@ const guidesIndexCards = GUIDES.map(
           </div>
           <div>
             <h3><a href="/guides/${g.slug}">${escapeHtml(g.title)}</a></h3>
-            <p class="card-domain">Updated ${escapeHtml(g.published)}</p>
+            <p class="card-domain">Updated ${escapeHtml(g.modified ?? g.published)}</p>
           </div>
           <p>${escapeHtml(g.description)}</p>
           <div class="card-actions">
@@ -231,7 +231,7 @@ for (const g of GUIDES) {
           headline: g.title,
           description: g.description,
           datePublished: g.published,
-          dateModified: g.published,
+          dateModified: g.modified ?? g.published,
           mainEntityOfPage: `${ORIGIN}/guides/${g.slug}`,
           author: { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: 'SuanSuan Tools', url: `${ORIGIN}/` },
           publisher: { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: 'SuanSuan Tools', url: `${ORIGIN}/` },
@@ -250,13 +250,12 @@ for (const g of GUIDES) {
       <h1>${escapeHtml(g.title)}</h1>
       <div class="guide-meta">
         <span>By SuanSuan Tools</span>
-        <span>Updated ${escapeHtml(g.published)}</span>
+        <span>Updated ${escapeHtml(g.modified ?? g.published)}</span>
         <span>${escapeHtml(g.readTime)}</span>
       </div>
 ${g.bodyHtml}
       <div class="guide-callout">
-        <h2>Try the Companion Tool: ${escapeHtml(g.relatedName)}</h2>
-        <p>Built by SuanSuan Tools to handle this workflow locally without unnecessary cloud uploads or sign-up friction.</p>
+        <h2>${escapeHtml(g.relatedName)}</h2>
         <a class="pill-btn pill-btn-primary" href="${g.relatedUrl}">${escapeHtml(g.relatedCta)} →</a>
       </div>
       <h2>More Engineering Guides</h2>
@@ -269,9 +268,9 @@ ${otherGuides}
 }
 
 const sitemapUrls = [
-  { loc: `${ORIGIN}/`, lastmod: '2026-12-19' },
-  { loc: `${ORIGIN}/guides/`, lastmod: '2026-12-19' },
-  ...GUIDES.map((g) => ({ loc: `${ORIGIN}/guides/${g.slug}`, lastmod: g.published })),
+  { loc: `${ORIGIN}/`, lastmod: '2026-12-27' },
+  { loc: `${ORIGIN}/guides/`, lastmod: GUIDES.map(g => g.modified ?? g.published).sort().at(-1) },
+  ...GUIDES.map((g) => ({ loc: `${ORIGIN}/guides/${g.slug}`, lastmod: g.modified ?? g.published })),
   { loc: `${ORIGIN}/about`, lastmod: '2026-12-19' },
   { loc: `${ORIGIN}/privacy`, lastmod: '2026-12-19' },
 ];

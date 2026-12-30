@@ -2,72 +2,30 @@ export const GUIDES = [
   {
     slug: 'google-play-14-day-closed-testing',
     category: 'Android Publishing',
-    title: 'Google Play 14-Day Closed Testing Guide: How Indie Developers Pass Production Review',
+    title: 'Google Play closed testing: who counts toward the 14 days?',
     description:
-      'A practical engineering breakdown of Google Play closed testing rules for personal developer accounts: recruiting real device testers, maintaining a 14-day continuous streak, collecting actionable feedback, and answering the production access questionnaire.',
+      'Check which testers qualify, account for a mid-test opt-out and document feedback when applying for Google Play production access.',
     published: '2026-12-11',
-    readTime: '7 min read',
+    modified: '2026-12-27',
+    readTime: '2 min read',
     relatedName: 'TestFlight for Android',
     relatedUrl: 'https://testflight.suanss.com/',
     relatedCta: 'Visit TestFlight Closed Testing',
     bodyHtml: `
-      <p>Since Google Play introduced mandatory closed testing for new personal developer accounts, shipping an Android app to Production is no longer just compiling a signed AAB and filling out store graphics. Reviewers now look for sustained, genuine engagement from real testers across real hardware before unlocking public release.</p>
-      <p>Most rejections do not happen because an app crashes on launch. They happen because developers treat the requirement as a passive 14-day countdown rather than an active quality feedback loop—leaving Google Play Console telemetry flat, with testers opting in once and never opening the app again.</p>
-
-      <h2>What Google Play Actually Evaluates During Closed Testing</h2>
-      <p>Google Play specifies at least 12 opted-in testers running continuously for 14 days (many teams target 20+ opted-in devices to absorb natural drop-off). Beyond raw headcount, production access reviewers evaluate signals across three areas:</p>
-      <ul>
-        <li><strong>Continuous daily engagement:</strong> Testers need to open and actually explore the app across multiple days, not just click the web opt-in link once and leave it installed untouched.</li>
-        <li><strong>Hardware and Android version diversity:</strong> Real physical phones spanning multiple OEMs (Samsung, Pixel, Xiaomi, OnePlus) and OS API levels produce far healthier diagnostic coverage than idle or emulated instances.</li>
-        <li><strong>Iterative updates from real feedback:</strong> Publishing at least one meaningful bug-fix or UX release during the 14-day window gives concrete evidence for the post-test questionnaire.</li>
-      </ul>
-
-      <h2>Common Failure Patterns That Trigger Production Rejection</h2>
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>Failure Pattern</th>
-              <th>What Reviewers See</th>
-              <th>How to Prevent It</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Day-1 opt-in drop-off</td>
-              <td>Testers install once on day 1 and generate zero foreground sessions afterwards</td>
-              <td>Use structured daily check-ins (at least 15s+ real exploration) and reminder notifications</td>
-            </tr>
-            <tr>
-              <td>Missing or broken opt-in track</td>
-              <td>Wrong Google Group linked or country availability excludes half your testers</td>
-              <td>Verify both Google Group membership and the Play Console "Join on Android" URL before Day 1</td>
-            </tr>
-            <tr>
-              <td>Vague review questionnaire answers</td>
-              <td>Generic responses claiming "all testers liked it" without concrete bug fixes</td>
-              <td>Track reported issues with device models, OS versions, and changelog commits shipped in v+1</td>
-            </tr>
-            <tr>
-              <td>Tester attrition mid-window</td>
-              <td>Count dips below threshold because someone uninstalls on day 8</td>
-              <td>Maintain a 15–20+ active physical device buffer rather than stopping at the bare minimum</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>A 14-Day Execution Workflow That Holds Up in Review</h2>
+      <p>For personal developer accounts created after November 13, 2023, Google Play requires at least 12 testers who have each stayed opted in to the closed test for the previous 14 days when you apply. Check the <a href="https://support.google.com/googleplay/android-developer/answer/14151465?hl=en">Google Play testing requirements</a> and your Play Console dashboard before scheduling a release.</p>
+      <h2>What if a tester leaves on day eight?</h2>
+      <p>Suppose 12 people join on Monday and one opts out eight days later. A replacement joins that afternoon. The total is back to 12, but only 11 people in that group will have a continuous 14-day history on the original target date. The replacement needs their own full window. The other 11 keep their histories.</p>
+      <p>If 13 people joined at the start and just one left, the remaining 12 can still qualify on the original schedule. Inviting someone or adding their address to a tester list does not complete their opt-in. Ask them to open the enrollment link using the Play account they will test with.</p>
+      <h2>Collect feedback that helps you decide whether to ship</h2>
+      <p>Continuous enrollment and actual product testing answer different questions. The published threshold counts testers and elapsed time. Google also asks how people used the app and what you changed. It does not specify a daily session length or a minimum number of bug fixes.</p>
       <ol>
-        <li><strong>Pre-flight check (Day 0):</strong> Set Countries/Regions in Play Console Closed Testing to All Countries (unless regionally restricted), bind a single Google Group email list, wait for Google Play review to approve the closed track release, and test the opt-in link from a secondary account first.</li>
-        <li><strong>Onboard an oversubscribed fleet (Days 1–3):</strong> Aim for 18–25 real testers rather than 12 so occasional missed days never reset your safety margin. Document device models and Android versions as testers join.</li>
-        <li><strong>Enforce real exploration (Days 4–10):</strong> Ask testers to exercise core user flows—login, offline behavior, dark mode, permissions—and submit structured feedback inside your tracker instead of plain "+1" comments.</li>
-        <li><strong>Ship an updated AAB (Days 8–12):</strong> Fix at least two concrete usability issues or edge crashes reported by closed testers, bump <code>versionCode</code>, and highlight the delta in Play Console release notes.</li>
-        <li><strong>Export evidence for Production Application (Day 14+):</strong> When Play Console enables "Apply for production", cite exact tester feedback themes, hardware models tested, and the specific fixes pushed before requesting approval.</li>
+        <li>Give each tester a realistic task, such as exporting a draft with the network disabled. Include the build number and expected outcome.</li>
+        <li>Record the device, Android version, steps, actual outcome and whether the issue repeated. Remove personal details from examples.</li>
+        <li>After a fix, repeat the original steps and record the result. Include remaining problems in your release decision.</li>
       </ol>
-
-      <h2>Preparing Screenshots and Compliance Before Applying</h2>
-      <p>Before submitting your Production application, verify your store listing graphics with <a href="https://preview.suanss.com/">AppPreviewed</a> so phone and tablet showcase slots meet Play Store resolution specs, and keep <a href="https://snapsaver.suanss.com/">SnapSaver</a> and <a href="https://xshare.suanss.com/">Xshare</a> privacy and test instructions updated for reviewers.</p>
+      <h2>Example of a useful test note</h2>
+      <p>“On Android 14, denying photo access left the import screen blank. In the next build we added a retry button. The tester denied access again and could return to the picker without restarting.” This is an illustration. Use observations from your own test when you apply.</p>
+      <p>Check eligibility in Play Console before applying. Meeting the enrollment threshold lets you request a review. Approval still depends on the review.</p>
     `,
   },
   {
@@ -240,7 +198,7 @@ export const GUIDES = [
     published: '2026-12-11',
     readTime: '6 min read',
     relatedName: 'CutImage Online Tools',
-    relatedUrl: 'https://imagetools.suanss.com/',
+    relatedUrl: 'https://imagetools.suanss.com/compress',
     relatedCta: 'Launch CutImage Compressor',
     bodyHtml: `
       <p>Oversized hero photos and uncropped PNG screenshots are consistently the top contributor to slow Largest Contentful Paint (LCP) scores. Modern browsers ship fast native encoders behind <code>HTMLCanvasElement.toBlob()</code>, enabling substantial weight savings without ever uploading private images to a server.</p>
@@ -271,7 +229,8 @@ export const GUIDES = [
     published: '2026-12-11',
     readTime: '5 min read',
     relatedName: 'DevTools JSON Toolbox',
-    relatedUrl: 'https://json.suanss.com/',
+    relatedUrl: 'https://json.suanss.com/tools/json-formatter/',
+    modified: '2026-12-27',
     relatedCta: 'Open DevTools JSON Formatter',
     bodyHtml: `
       <p>Have you ever copied an order ID or Twitter/Snowflake identifier like <code>1849203847561928374</code> from an API response into browser DevTools only to see it silently change to <code>1849203847561928400</code> when re-serialized? That silent corruption is one of the most expensive frontend-backend JSON bugs in production APIs.</p>
@@ -292,39 +251,37 @@ JSON.parse('{"id": 1849203847561928374}').id
       </ul>
 
       <h2>Browser-Local Token-Safe Debugging</h2>
-      <p><a href="https://json.suanss.com/tools/json-formatter/">DevTools JSON Formatter</a> formats and validates JSON locally using text-preserving scanning, alongside timestamp conversion, JWT header/payload inspection, SHA/HMAC Web Crypto hashing, and TypeScript/Go struct generation—all without transmitting API keys or production records off your machine.</p>
+      <p><a href="https://json.suanss.com/tools/json-formatter/">DevTools JSON Formatter</a> preserves the original number tokens during formatting, minification and key sorting. Paste the raw response from the Network panel. The example above should still end in <code>8374</code> in both the tree and copied text. If the input already ends in <code>8400</code>, retrieve the original response before continuing. Duplicate keys can be merged when formatting or sorting.</p>
     `,
   },
   {
     slug: 'android-scoped-storage-safe-photo-cleanup',
     category: 'Android Storage',
-    title: 'Android Scoped Storage & Photo Cleanup Safety: How MediaStore Trash Prevents Data Loss',
+    title: 'How to check whether an Android photo can be restored',
     description:
-      'How Android 11–15 Scoped Storage, READ_MEDIA_VISUAL_USER_SELECTED, and MediaStore.createTrashRequest let on-device photo organizers build yearly FlipBooks and swipe cleanup without permanent accidental deletion.',
+      'Use a disposable photo to check how selection, app undo, Android trash and permanent deletion work before cleaning up a gallery.',
     published: '2026-12-19',
-    readTime: '6 min read',
+    modified: '2026-12-27',
+    readTime: '2 min read',
     relatedName: 'TidyFlip：Memories & clean',
     relatedUrl: 'https://tidyflip.suanss.com/',
     relatedCta: 'Explore TidyFlip Official Site',
     bodyHtml: `
-      <p>Cleaning up years of camera-roll clutter—duplicate burst shots, accidental pocket recordings, and old screenshots—should feel tactile and reversible rather than risky. Modern Android versions enforce strict Scoped Storage boundaries specifically so apps cannot silently delete or exfiltrate personal photos in the background.</p>
-
-      <h2>Safe Deletion Under Android 11–15 MediaStore</h2>
-      <ul>
-        <li><strong>Selected photo access (Android 14+):</strong> Declaring <code>READ_MEDIA_VISUAL_USER_SELECTED</code> alongside media permissions lets users grant either full library access for yearly FlipBooks or partial photo access cleanly.</li>
-        <li><strong>Two-step recoverable deletion:</strong> Calling <code>MediaStore.createTrashRequest()</code> instead of an immediate hard delete invokes Android's native system confirmation sheet and moves discarded clutter into the system trash bin, remaining recoverable for 30 days.</li>
-        <li><strong>Zero-upload EXIF timeline clustering:</strong> Grouping thousands of photos into yearly memory FlipBooks, 12-month calendars, and MP4 recap clips relies strictly on local <code>MediaStore</code> queries and hardware codecs—no cloud indexing required.</li>
-      </ul>
-
-      <h2>Checklist for Private On-Device Photo Organizers</h2>
+      <p>A missing photo may be outside an app’s permission scope, waiting in a cleanup queue, or already in the gallery trash. Before acting on a large batch, check which of these states your app shows. Keep an independent backup of photos you cannot replace.</p>
+      <h2>Try the full round trip with one test image</h2>
       <ol>
-        <li>Keep visual clustering, duplicate scoring, and video encoding 100% offline with zero server uploads.</li>
-        <li>Disable ad-id profiling inside diagnostic SDKs (<code>AD_STORAGE=denied</code>, <code>AD_PERSONALIZATION=denied</code>) so analytics never mixes with personal photo usage.</li>
-        <li>Publish clear, transparent local data deletion guidance (for example via <code>/delete-account</code>) alongside Android system storage controls.</li>
+        <li>Take a disposable screenshot. Open it in the system gallery and note its time and folder. If the gallery syncs to a cloud account, check how it handles deletions on other devices.</li>
+        <li>In TidyFlip, find that date on the calendar. Swipe the screenshot into Recently Deleted. Before confirming a system action, try the app’s undo gesture and check the selection again.</li>
+        <li>Queue only the test image again. Read the Android prompt. If it says permanent deletion or you cannot tell which item is selected, cancel. A request to move an item to trash is the one to test.</li>
+        <li>After confirming a move to trash, open the gallery’s Trash, Bin or Recently Deleted view. Check the item and its displayed expiry. Restore it, then reopen the original folder and verify that the full image opens.</li>
       </ol>
-
-      <h2>Tactile FlipBooks Without Cloud Lock-In</h2>
-      <p><a href="https://tidyflip.suanss.com/">TidyFlip：Memories &amp; clean</a> applies this exact architecture—turning camera rolls into 3D yearly FlipBooks with date-aware calendar cleanup, shake-to-undo swipe gestures, and native Android system trash safety.</p>
+      <p>If the test image is missing at any step, stop before processing more files. Check the gallery account, storage location and photo permissions. Avoid emptying the bin or clearing app storage while investigating.</p>
+      <h2>Why a photo may disappear from one app only</h2>
+      <p>On Android 14 and later, you can grant access to selected photos. A photo can remain in the system gallery while an organizer cannot see it. Review the app’s Photos and videos permission and reselect the test image if needed. See <a href="https://developer.android.com/about/versions/14/changes/partial-photo-video-access">Android’s selected photos access guide</a>.</p>
+      <h2>What the system confirmation means</h2>
+      <p>On Android 11 and later, <a href="https://developer.android.com/training/data-storage/shared/media#remove-item">MediaStore distinguishes trash and deletion requests</a>. A trash request can mark selected items as trashed or restore them. A delete request can permanently remove them. An app’s pending list alone does not tell you which request was made.</p>
+      <p>Android documents a typical trash lifetime of 30 days in <a href="https://developer.android.com/reference/android/provider/MediaStore.MediaColumns#DATE_EXPIRES">DATE_EXPIRES</a>. The actual expiry can vary, and a user can empty the bin earlier. Restore anything important promptly.</p>
+      <p>For app preferences and local profile information, use the <a href="https://tidyflip.suanss.com/delete-account">TidyFlip local data guide</a>. Clearing an app’s data is a separate operation from restoring gallery media.</p>
     `,
   },
 ];
